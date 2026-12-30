@@ -1,0 +1,584 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Mohamad Najmi | UTeM FTMK Portfolio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="ca0aa90e64de4203===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#161618',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#E8E8FC',
+        'on-primary-container': '#141414',
+        'secondary': '#5D5FEF',
+        'on-secondary': '#FFFFFF',
+        'deep-accent': '#161618',
+        'on-deep-accent': '#FFFFFF',
+        'pastel-blue': '#A9D7EE',
+        'pastel-lavender': '#DFC7F2',
+        'pastel-sand': '#D8B78E',
+        'pastel-mint': '#AEE8CC',
+        'pastel-olive': '#A3BF76',
+        'ink-charcoal': '#141414',
+        'ink-hairline': '#1A1A1A',
+        'surface': '#F3F3F5',
+        'surface-container-low': '#F5F5F7',
+        'surface-container': '#FFFFFF',
+        'surface-container-high': '#E5E5EA',
+        'on-surface': '#141414',
+        'on-surface-variant': '#6E6E77',
+        'outline': '#1A1A1A',
+        'outline-variant': '#D4D4DC',
+        'success': '#059669',
+        'on-success': '#1C1C1C',
+        'warning': '#D97706',
+        'on-warning': '#141414',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '64px',
+      },
+      fontFamily: {
+        'display': ['"Syncopate"', 'sans-serif'],
+        'headline': ['"Syncopate"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"Geist Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['38px', { lineHeight: '48px', letterSpacing: '1px', fontWeight: '700' }],
+        'display-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['22px', { lineHeight: '28px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'headline-sm': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    @keyframes pageEnter {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .page-enter {
+      animation: pageEnter 360ms cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-7px) rotate(1.5deg); }
+    }
+    @keyframes floatReverse {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(6px) rotate(-1.5deg); }
+    }
+    .animate-float-slow { animation: floatSlow 6.5s ease-in-out infinite; }
+    .animate-float-reverse { animation: floatReverse 7.5s ease-in-out infinite; }
+
+    @keyframes feedbackPop {
+      from { opacity: 0; transform: translateY(8px) scale(0.98); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    .feedback-pop {
+      animation: feedbackPop 260ms cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    .bento-card {
+      transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 240ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .bento-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 4px 4px 0px #1A1A1A;
+    }
+
+    .ambient-dot-grid {
+      background-image: radial-gradient(#1A1A1A 1px, transparent 1px);
+      background-size: 16px 16px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .page-enter, .animate-float-slow, .animate-float-reverse, .feedback-pop { animation: none !important; }
+      .bento-card { transition: none !important; }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-pastel-lavender selection:text-on-surface overflow-x-clip">
+  <!-- Top Scroll Progress Bar -->
+  <div id="scroll-progress-bar" aria-hidden="true" class="fixed top-0 left-0 right-0 h-1 z-[60] pointer-events-none origin-left scale-x-0" style="background: linear-gradient(90deg, #A9D7EE 0%, #5D5FEF 55%, #DFC7F2 100%);"></div>
+
+  <!-- Subtle Ambient Margin Objects -->
+  <div aria-hidden="true" class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+    <div class="ambient-dot-grid absolute top-28 right-4 w-28 h-28 opacity-[0.07]" data-parallax-speed="-0.015"></div>
+    <div class="ambient-dot-grid absolute bottom-32 left-6 w-32 h-24 opacity-[0.07]" data-parallax-speed="0.015"></div>
+    <svg data-parallax-speed="0.03" class="animate-float-slow hidden xl:block absolute top-44 left-8 w-6 h-6 opacity-70" viewBox="0 0 24 24" fill="#DFC7F2" stroke="#1A1A1A" stroke-width="1.5">
+      <path d="M12 2L14.5 9.5L22 12L14.5 14.5L12 22L9.5 14.5L2 12L9.5 9.5L12 2Z"></path>
+    </svg>
+    <div data-parallax-speed="-0.025" class="animate-float-reverse hidden xl:block absolute top-72 right-10 w-4 h-4 rounded-full bg-pastel-mint border border-outline opacity-75"></div>
+    <div data-parallax-speed="0.02" class="animate-float-slow hidden xl:block absolute top-[55%] left-10 w-10 h-4 rounded-full border border-outline/40 bg-pastel-sand/50"></div>
+    <svg data-parallax-speed="-0.03" class="animate-float-reverse hidden xl:block absolute bottom-44 right-12 w-5 h-5 opacity-65" viewBox="0 0 24 24" fill="#A9D7EE" stroke="#1A1A1A" stroke-width="1.5">
+      <path d="M12 2L14.5 9.5L22 12L14.5 14.5L12 22L9.5 14.5L2 12L9.5 9.5L12 2Z"></path>
+    </svg>
+  </div>
+
+  <div class="relative z-10 min-h-screen flex flex-col">
+
+    <!-- Persistent Two-Row Light Header -->
+    <header class="sticky top-0 z-50 bg-surface-container-low/80 backdrop-blur-md border-b border-outline">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg lg:px-gutter-xl">
+        <!-- Top Row: Brand Name + Go to page -->
+        <div class="h-16 flex items-center justify-between gap-gutter-lg border-b border-outline-variant">
+          <a href="../home-overview/HomeOverview.html" class="flex items-center gap-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary rounded-full">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAh-n8mNd-FRgjUbo6m0bzp0ZrbYmZ2G9d_gFp6yx4p_Vv02qt-PZ7xSs-TS4BfjIyigrQmCs2d3P-F6FbgS8SgJfzccUZW3myyiAP86BcQSHvYFOB335AE3pQndMNrWhTG2p8ZMu3cAG-167FoxbWZsdu6SoIIqC5UGY9WM3V7QK86uZnaRlq0UyK291o1t9rZewYGVxHXz7PVlVIz5JDCRJlHKA2UP7Lm9eCkjyRE_Rx5uL10Smd51A" alt="Mohamad Najmi" class="w-9 h-9 rounded-full object-cover object-center border border-outline shrink-0" data-stitch-original-src="d1eccb5746ed6a08===../../uploads/najmi-59a949.png">
+            <span data-design-text-token="headline-sm" class="font-display text-headline-sm uppercase tracking-wider text-on-surface">Mohamad Najmi</span>
+          </a>
+
+          <div class="relative">
+            <button type="button" id="go-to-page-btn" aria-expanded="false" aria-controls="go-to-page-menu" class="inline-flex items-center gap-2 min-h-[40px] px-4 py-2 rounded-full bg-surface-container border border-outline-variant font-label text-label-md text-on-surface transition-colors duration-state-change ease-state-change hover:border-outline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+              <span data-design-text-token="label-md">Go to page</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">expand_more</span>
+            </button>
+            <div id="go-to-page-menu" class="absolute right-0 mt-2 w-56 rounded-lg bg-surface-container border border-outline shadow-sm py-2 z-50" hidden>
+              <a href="../home-overview/HomeOverview.html" class="block px-4 py-2.5 font-label text-label-md text-on-surface hover:bg-surface-container-low">Home</a>
+              <a href="../personal-contact/PersonalContact.html" class="block px-4 py-2.5 font-label text-label-md text-on-surface hover:bg-surface-container-low">About &amp; Qualities</a>
+              <a href="../academic-history/AcademicHistory.html" class="block px-4 py-2.5 font-label text-label-md text-on-surface hover:bg-surface-container-low">Education</a>
+              <a href="../personal-skills/PersonalSkills.html" class="block px-4 py-2.5 font-label text-label-md text-on-surface hover:bg-surface-container-low">Skills</a>
+              <a href="../projects-showcase/ProjectsShowcase.html" class="block px-4 py-2.5 font-label text-label-md text-on-surface hover:bg-surface-container-low">Projects</a>
+              <a href="../resume/Resume.html" class="block px-4 py-2.5 font-label text-label-md text-on-surface hover:bg-surface-container-low">Resume</a>
+              <a href="ProjectDetail.html" class="flex items-center justify-between px-4 py-2.5 font-label text-label-md font-bold text-secondary bg-primary-container/60">
+                <span>Contact</span>
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">check</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Second Row: Centered Navigation Links with Sliding Indicator -->
+        <nav aria-label="Primary Navigation" class="relative flex items-center justify-center gap-1 sm:gap-4 md:gap-6 overflow-x-auto">
+          <span id="nav-sliding-indicator" aria-hidden="true" class="pointer-events-none absolute bottom-0 left-0 h-1 rounded-t-full bg-secondary transition-all duration-300 ease-out"></span>
+          <a href="../home-overview/HomeOverview.html" class="nav-tab relative px-3 py-3.5 font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="../personal-contact/PersonalContact.html" class="nav-tab relative px-3 py-3.5 font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+            <span data-design-text-token="label-lg">About</span>
+          </a>
+          <a href="../academic-history/AcademicHistory.html" class="nav-tab relative px-3 py-3.5 font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+            <span data-design-text-token="label-lg">Education</span>
+          </a>
+          <a href="../personal-skills/PersonalSkills.html" class="nav-tab relative px-3 py-3.5 font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+            <span data-design-text-token="label-lg">Skills</span>
+          </a>
+          <a href="../projects-showcase/ProjectsShowcase.html" class="nav-tab relative px-3 py-3.5 font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+            <span data-design-text-token="label-lg">Projects</span>
+          </a>
+          <a href="../resume/Resume.html" class="nav-tab relative px-3 py-3.5 font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+            <span data-design-text-token="label-lg">Resume</span>
+          </a>
+          <a href="ProjectDetail.html" aria-current="page" class="nav-tab relative px-3 py-3.5 font-label text-label-lg font-bold text-on-surface whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+            <span data-design-text-token="label-lg">Contact</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="page-enter flex-1 max-w-[1200px] w-full mx-auto px-gutter-lg lg:px-gutter-xl py-section flex flex-col gap-section">
+
+      <!-- 50/50 Split-Color Pastel Lavender / Warm Sand Feature Banner + Direct Channels -->
+      <section aria-labelledby="get-in-touch-heading" class="bento-card rounded-xl border border-outline overflow-hidden bg-surface-container">
+        <!-- 50/50 Split Banner -->
+        <div class="grid grid-cols-1 md:grid-cols-2 border-b border-outline">
+          <div class="p-8 lg:p-10 bg-pastel-lavender flex flex-col justify-center gap-3 border-b md:border-b-0 md:border-r border-outline">
+            <span class="inline-flex w-fit items-center gap-2 px-3.5 py-1.5 rounded-full bg-surface-container text-on-surface border border-outline font-mono text-mono-sm">
+              <span class="material-symbols-outlined text-[16px] text-on-surface" aria-hidden="true">alternate_email</span>
+              <span data-design-text-token="mono-sm">Direct Channels · Melaka &amp; Johor, MY</span>
+            </span>
+            <h1 id="get-in-touch-heading" data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg uppercase text-on-surface leading-tight">
+              Get in <span class="inline-block px-4 py-0.5 rounded-full border-[1.5px] border-outline bg-surface-container">Touch</span>
+            </h1>
+          </div>
+          <div class="p-8 lg:p-10 bg-pastel-sand flex flex-col justify-center gap-3">
+            <span data-design-text-token="mono-sm" class="inline-flex w-fit px-3 py-1 rounded-full bg-surface-container border border-outline font-mono text-mono-sm text-on-surface uppercase">
+              Internship &amp; Collaboration
+            </span>
+            <p data-design-text-token="title-lg" class="font-title text-title-lg font-bold text-on-surface">
+              For internships, projects, or collaboration opportunities.
+            </p>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface/80">
+              Available for industrial training across Pulau Pinang, Johor, Melaka, and Kuala Lumpur.
+            </p>
+          </div>
+        </div>
+
+        <!-- Stacked Horizontal Contact Rows with Hairline Dividers -->
+        <div class="px-8 lg:px-10 divide-y divide-outline">
+          <!-- WhatsApp -->
+          <div class="py-5 flex items-center justify-between gap-4">
+            <div class="flex items-center gap-4 min-w-0">
+              <span class="inline-flex items-center justify-center w-11 h-11 rounded-md bg-pastel-mint border border-outline text-on-surface shrink-0">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">chat</span>
+              </span>
+              <div class="flex flex-col min-w-0">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">WhatsApp</span>
+                <span data-design-text-token="title-lg" class="font-title text-title-lg font-bold text-on-surface tabular-nums truncate">+6011-27318311</span>
+              </div>
+            </div>
+            <button type="button" data-copy-label="WhatsApp" data-copy-value="+601127318311" class="copy-btn inline-flex items-center justify-center gap-1.5 min-h-[44px] px-5 py-2 rounded-full border border-outline bg-surface-container text-on-surface font-label text-label-md transition-all duration-200 hover:-translate-y-0.5 hover:bg-primary hover:text-on-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary shrink-0">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">content_copy</span>
+              <span>Copy</span>
+            </button>
+          </div>
+
+          <!-- Gmail -->
+          <div class="py-5 flex items-center justify-between gap-4">
+            <div class="flex items-center gap-4 min-w-0">
+              <span class="inline-flex items-center justify-center w-11 h-11 rounded-md bg-pastel-blue border border-outline text-on-surface shrink-0">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">mail</span>
+              </span>
+              <div class="flex flex-col min-w-0">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Gmail</span>
+                <span data-design-text-token="title-lg" class="font-title text-title-lg font-bold text-on-surface truncate">mnajmi06@gmail.com</span>
+              </div>
+            </div>
+            <button type="button" data-copy-label="Gmail" data-copy-value="mnajmi06@gmail.com" class="copy-btn inline-flex items-center justify-center gap-1.5 min-h-[44px] px-5 py-2 rounded-full border border-outline bg-surface-container text-on-surface font-label text-label-md transition-all duration-200 hover:-translate-y-0.5 hover:bg-primary hover:text-on-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary shrink-0">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">content_copy</span>
+              <span>Copy</span>
+            </button>
+          </div>
+
+          <!-- GitHub -->
+          <div class="py-5 flex items-center justify-between gap-4">
+            <div class="flex items-center gap-4 min-w-0">
+              <span class="inline-flex items-center justify-center w-11 h-11 rounded-md bg-pastel-lavender border border-outline text-on-surface shrink-0">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">code</span>
+              </span>
+              <div class="flex flex-col min-w-0">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">GitHub</span>
+                <span data-design-text-token="title-lg" class="font-title text-title-lg font-bold text-on-surface truncate">github.com/yqtrre</span>
+              </div>
+            </div>
+            <button type="button" data-copy-label="GitHub" data-copy-value="https://github.com/yqtrre" class="copy-btn inline-flex items-center justify-center gap-1.5 min-h-[44px] px-5 py-2 rounded-full border border-outline bg-surface-container text-on-surface font-label text-label-md transition-all duration-200 hover:-translate-y-0.5 hover:bg-primary hover:text-on-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary shrink-0">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">content_copy</span>
+              <span>Copy</span>
+            </button>
+          </div>
+
+          <!-- LinkedIn -->
+          <div class="py-5 flex items-center justify-between gap-4">
+            <div class="flex items-center gap-4 min-w-0">
+              <span class="inline-flex items-center justify-center w-11 h-11 rounded-md bg-pastel-sand border border-outline text-on-surface shrink-0">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">work</span>
+              </span>
+              <div class="flex flex-col min-w-0">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">LinkedIn</span>
+                <span data-design-text-token="title-lg" class="font-title text-title-lg font-bold text-on-surface truncate">linkedin.com/in/mohamad-najmi-11b440399/</span>
+              </div>
+            </div>
+            <button type="button" data-copy-label="LinkedIn" data-copy-value="https://www.linkedin.com/in/mohamad-najmi-11b440399/" class="copy-btn inline-flex items-center justify-center gap-1.5 min-h-[44px] px-5 py-2 rounded-full border border-outline bg-surface-container text-on-surface font-label text-label-md transition-all duration-200 hover:-translate-y-0.5 hover:bg-primary hover:text-on-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary shrink-0">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">content_copy</span>
+              <span>Copy</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Clean Off-White Contact Form -->
+      <section aria-labelledby="form-heading" class="bento-card p-8 lg:p-10 rounded-xl bg-surface-container border border-outline flex flex-col gap-6">
+        <div class="flex flex-col gap-2 max-w-2xl">
+          <h2 id="form-heading" data-design-text-token="headline-md" class="font-display text-headline-md uppercase text-on-surface">
+            Send a Message
+          </h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+            Share details about your internship opening, software/networking role, or project inquiry. Typical response within 24 hours.
+          </p>
+        </div>
+
+        <form id="contact-form" class="flex flex-col gap-5" novalidate>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+            <label class="flex flex-col gap-2">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Name</span>
+              <input id="contact-name" name="name" type="text" required placeholder="e.g. Aina Sofea" class="w-full min-h-[48px] px-4 py-3 rounded-lg bg-surface-container-low border border-outline text-on-surface placeholder:text-on-surface-variant/60 font-body text-body-md transition-all duration-200 focus:outline-none focus:bg-surface-container focus:border-secondary focus:ring-2 focus:ring-secondary/25">
+            </label>
+
+            <label class="flex flex-col gap-2">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Email</span>
+              <div class="relative flex items-center">
+                <span aria-hidden="true" class="material-symbols-outlined text-on-surface-variant text-[20px] absolute left-3.5 pointer-events-none">mail</span>
+                <input id="contact-email" name="email" type="email" required inputmode="email" placeholder="recruiter@company.com" class="w-full min-h-[48px] pl-11 pr-4 py-3 rounded-lg bg-surface-container-low border border-outline text-on-surface placeholder:text-on-surface-variant/60 font-body text-body-md transition-all duration-200 focus:outline-none focus:bg-surface-container focus:border-secondary focus:ring-2 focus:ring-secondary/25">
+              </div>
+            </label>
+          </div>
+
+          <label class="flex flex-col gap-2">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Subject</span>
+            <input id="contact-subject" name="subject" type="text" required placeholder="Software / Systems Internship Inquiry" class="w-full min-h-[48px] px-4 py-3 rounded-lg bg-surface-container-low border border-outline text-on-surface placeholder:text-on-surface-variant/60 font-body text-body-md transition-all duration-200 focus:outline-none focus:bg-surface-container focus:border-secondary focus:ring-2 focus:ring-secondary/25">
+          </label>
+
+          <label class="flex flex-col gap-2">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Message</span>
+            <textarea id="contact-message" name="message" rows="5" required placeholder="Share details about the role, team, or interview schedule..." class="w-full px-4 py-3 rounded-lg bg-surface-container-low border border-outline text-on-surface placeholder:text-on-surface-variant/60 font-body text-body-md transition-all duration-200 focus:outline-none focus:bg-surface-container focus:border-secondary focus:ring-2 focus:ring-secondary/25 resize-y"></textarea>
+          </label>
+
+          <div id="form-feedback" role="status" aria-live="polite" hidden class="p-4 rounded-lg bg-pastel-mint border border-outline flex items-center gap-3">
+            <span class="material-symbols-outlined text-on-surface text-[20px]" aria-hidden="true">check_circle</span>
+            <span id="form-feedback-text" data-design-text-token="body-md" class="font-body text-body-md text-on-surface"></span>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-between gap-4 pt-1">
+            <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Available for industrial training across Pulau Pinang, Johor, and KL.</span>
+            <button type="submit" id="send-message-btn" class="inline-flex items-center justify-center gap-2 min-h-[48px] px-7 py-3 rounded-full bg-primary text-on-primary font-label text-label-lg transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[3px_3px_0px_#5D5FEF] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary focus-visible:ring-offset-2 focus-visible:ring-offset-surface">
+              <span data-design-text-token="label-lg">Send Message</span>
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_forward</span>
+            </button>
+          </div>
+        </form>
+      </section>
+
+    </main>
+
+    <!-- Instant "Copied!" Toast Notification -->
+    <div id="contact-toast" role="status" aria-live="polite" class="pointer-events-none fixed bottom-6 right-6 z-50 inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-primary text-on-primary border border-outline shadow-[3px_3px_0px_#5D5FEF] font-label text-label-md opacity-0 translate-y-2 transition-all duration-200">
+      <span class="material-symbols-outlined text-[18px] text-pastel-mint" aria-hidden="true">check_circle</span>
+      <span id="contact-toast-text">Copied!</span>
+    </div>
+
+    <!-- Persistent Clean Footer with Electric Indigo Social Buttons -->
+    <footer class="border-t border-outline bg-surface-container-low">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg lg:px-gutter-xl py-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-1">
+          <span data-design-text-token="headline-sm" class="font-display text-headline-sm uppercase text-on-surface">Mohamad Najmi</span>
+          <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+            Faculty of Information and Communication Technology (FTMK), UTeM · Melaka, Malaysia
+          </span>
+        </div>
+
+        <nav aria-label="Footer Navigation" class="flex flex-wrap items-center gap-6">
+          <a href="../home-overview/HomeOverview.html" class="font-label text-label-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Home</a>
+          <a href="../personal-contact/PersonalContact.html" class="font-label text-label-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">About</a>
+          <a href="../academic-history/AcademicHistory.html" class="font-label text-label-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Education</a>
+          <a href="../personal-skills/PersonalSkills.html" class="font-label text-label-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Skills</a>
+          <a href="../projects-showcase/ProjectsShowcase.html" class="font-label text-label-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Projects</a>
+        </nav>
+
+        <div class="flex items-center gap-2.5">
+          <a href="https://github.com/yqtrre" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-secondary text-on-secondary transition-transform duration-state-change hover:-translate-y-0.5">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">code</span>
+          </a>
+          <a href="https://www.linkedin.com/in/mohamad-najmi-11b440399/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-secondary text-on-secondary transition-transform duration-state-change hover:-translate-y-0.5">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">work</span>
+          </a>
+          <a href="mailto:mnajmi06@gmail.com" aria-label="Email" class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-secondary text-on-secondary transition-transform duration-state-change hover:-translate-y-0.5">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">mail</span>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const btn = document.getElementById('go-to-page-btn');
+      const menu = document.getElementById('go-to-page-menu');
+      if (btn && menu) {
+        btn.addEventListener('click', function () {
+          const isOpen = !menu.hidden;
+          menu.hidden = isOpen;
+          btn.setAttribute('aria-expanded', String(!isOpen));
+        });
+        document.addEventListener('click', function (e) {
+          if (!btn.contains(e.target) && !menu.contains(e.target)) {
+            menu.hidden = true;
+            btn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+
+      // Sliding active underline in primary navigation
+      const nav = document.querySelector('nav[aria-label="Primary Navigation"]');
+      const indicator = document.getElementById('nav-sliding-indicator');
+      if (nav && indicator) {
+        const tabs = nav.querySelectorAll('.nav-tab');
+        const activeTab = nav.querySelector('[aria-current="page"]') || tabs[0];
+        function moveIndicator(target) {
+          if (!target) return;
+          const navRect = nav.getBoundingClientRect();
+          const tabRect = target.getBoundingClientRect();
+          const left = tabRect.left - navRect.left + nav.scrollLeft + 8;
+          const width = Math.max(20, tabRect.width - 16);
+          indicator.style.width = width + 'px';
+          indicator.style.transform = 'translateX(' + left + 'px)';
+        }
+        moveIndicator(activeTab);
+        tabs.forEach(function (tab) {
+          tab.addEventListener('mouseenter', function () { moveIndicator(tab); });
+          tab.addEventListener('focusin', function () { moveIndicator(tab); });
+          tab.addEventListener('click', function () { moveIndicator(tab); });
+        });
+        nav.addEventListener('mouseleave', function () { moveIndicator(activeTab); });
+        window.addEventListener('resize', function () { moveIndicator(activeTab); });
+      }
+
+      // Top scroll-progress bar
+      const progressBar = document.getElementById('scroll-progress-bar');
+      let scrollTicking = false;
+      function updateScrollProgress() {
+        scrollTicking = false;
+        if (!progressBar) return;
+        const scrollTop = window.scrollY || document.documentElement.scrollTop;
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        const ratio = docHeight > 0 ? Math.min(1, Math.max(0, scrollTop / docHeight)) : 0;
+        progressBar.style.transform = 'scaleX(' + ratio + ')';
+      }
+      window.addEventListener('scroll', function () {
+        if (!scrollTicking) {
+          scrollTicking = true;
+          window.requestAnimationFrame(updateScrollProgress);
+        }
+      }, { passive: true });
+      updateScrollProgress();
+
+      // Subtle mouse parallax drift on ambient objects
+      const parallaxEls = document.querySelectorAll('[data-parallax-speed]');
+      if (parallaxEls.length && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        let mouseTicking = false;
+        let lastX = 0;
+        let lastY = 0;
+        window.addEventListener('mousemove', function (e) {
+          lastX = (e.clientX / window.innerWidth) - 0.5;
+          lastY = (e.clientY / window.innerHeight) - 0.5;
+          if (!mouseTicking) {
+            mouseTicking = true;
+            window.requestAnimationFrame(function () {
+              mouseTicking = false;
+              parallaxEls.forEach(function (el) {
+                const speed = parseFloat(el.getAttribute('data-parallax-speed') || '0');
+                const dx = (lastX * speed * 600).toFixed(1);
+                const dy = (lastY * speed * 600).toFixed(1);
+                el.style.transform = 'translate3d(' + dx + 'px, ' + dy + 'px, 0)';
+              });
+            });
+          }
+        }, { passive: true });
+      }
+
+      // Instant "Copied!" toast feedback on channel copy buttons
+      const copyBtns = document.querySelectorAll('.copy-btn[data-copy-value]');
+      const contactToast = document.getElementById('contact-toast');
+      const contactToastText = document.getElementById('contact-toast-text');
+      let toastTimer = null;
+      copyBtns.forEach(function (copyBtn) {
+        copyBtn.addEventListener('click', function () {
+          const val = copyBtn.getAttribute('data-copy-value');
+          const channel = copyBtn.getAttribute('data-copy-label') || 'Contact';
+          if (navigator.clipboard && val) {
+            navigator.clipboard.writeText(val).catch(function () {});
+          }
+          const labelSpan = copyBtn.querySelector('span:last-child');
+          if (labelSpan) {
+            labelSpan.textContent = 'Copied!';
+            setTimeout(function () {
+              labelSpan.textContent = 'Copy';
+            }, 1800);
+          }
+          if (contactToast && contactToastText) {
+            contactToastText.textContent = 'Copied ' + channel + '!';
+            contactToast.classList.remove('opacity-0', 'translate-y-2');
+            contactToast.classList.add('opacity-100', 'translate-y-0');
+            if (toastTimer) clearTimeout(toastTimer);
+            toastTimer = setTimeout(function () {
+              contactToast.classList.add('opacity-0', 'translate-y-2');
+              contactToast.classList.remove('opacity-100', 'translate-y-0');
+            }, 2000);
+          }
+        });
+      });
+
+      // Animated confirmation state on Send Message
+      const form = document.getElementById('contact-form');
+      const feedback = document.getElementById('form-feedback');
+      const feedbackText = document.getElementById('form-feedback-text');
+      const sendBtn = document.getElementById('send-message-btn');
+      if (form && feedback && feedbackText) {
+        form.addEventListener('submit', function (event) {
+          event.preventDefault();
+          const nameInput = document.getElementById('contact-name');
+          const nameVal = nameInput && nameInput.value.trim() ? nameInput.value.trim() : 'there';
+          feedbackText.textContent = 'Thank you, ' + nameVal + '. Your message has been prepared for Mohamad Najmi.';
+          feedback.classList.remove('feedback-pop');
+          feedback.hidden = false;
+          void feedback.offsetWidth;
+          feedback.classList.add('feedback-pop');
+          if (sendBtn) {
+            const btnLabel = sendBtn.querySelector('span[data-design-text-token="label-lg"]');
+            if (btnLabel) {
+              btnLabel.textContent = 'Message Sent!';
+              setTimeout(function () {
+                btnLabel.textContent = 'Send Message';
+              }, 2000);
+            }
+          }
+          form.reset();
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

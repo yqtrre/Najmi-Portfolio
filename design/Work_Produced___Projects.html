@@ -1,0 +1,634 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects — Mohamad Najmi | UTeM FTMK Portfolio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="ca0aa90e64de4203===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#161618',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#E8E8FC',
+        'on-primary-container': '#141414',
+        'secondary': '#5D5FEF',
+        'on-secondary': '#FFFFFF',
+        'deep-accent': '#161618',
+        'on-deep-accent': '#FFFFFF',
+        'pastel-blue': '#A9D7EE',
+        'pastel-lavender': '#DFC7F2',
+        'pastel-sand': '#D8B78E',
+        'pastel-mint': '#AEE8CC',
+        'pastel-olive': '#A3BF76',
+        'ink-charcoal': '#141414',
+        'ink-hairline': '#1A1A1A',
+        'surface': '#F3F3F5',
+        'surface-container-low': '#F5F5F7',
+        'surface-container': '#FFFFFF',
+        'surface-container-high': '#E5E5EA',
+        'on-surface': '#141414',
+        'on-surface-variant': '#6E6E77',
+        'outline': '#1A1A1A',
+        'outline-variant': '#D4D4DC',
+        'success': '#059669',
+        'on-success': '#1C1C1C',
+        'warning': '#D97706',
+        'on-warning': '#141414',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '64px',
+      },
+      fontFamily: {
+        'display': ['"Syncopate"', 'sans-serif'],
+        'headline': ['"Syncopate"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"Geist Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['38px', { lineHeight: '48px', letterSpacing: '1px', fontWeight: '700' }],
+        'display-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['22px', { lineHeight: '28px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'headline-sm': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    @keyframes pageEnter {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .page-enter {
+      animation: pageEnter 360ms cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-7px) rotate(1.5deg); }
+    }
+    @keyframes floatReverse {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(6px) rotate(-1.5deg); }
+    }
+    .animate-float-slow { animation: floatSlow 6.5s ease-in-out infinite; }
+    .animate-float-reverse { animation: floatReverse 7.5s ease-in-out infinite; }
+
+    @keyframes filterReveal {
+      from { opacity: 0; transform: translateY(10px) scale(0.98); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    .filter-reveal {
+      animation: filterReveal 300ms cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    .bento-card {
+      transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 240ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .bento-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 4px 4px 0px #1A1A1A;
+    }
+
+    .ambient-dot-grid {
+      background-image: radial-gradient(#1A1A1A 1px, transparent 1px);
+      background-size: 16px 16px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .page-enter, .animate-float-slow, .animate-float-reverse, .filter-reveal { animation: none !important; }
+      .bento-card { transition: none !important; }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-pastel-lavender selection:text-on-surface overflow-x-clip">
+  <!-- Top Scroll Progress Bar -->
+  <div id="scroll-progress-bar" aria-hidden="true" class="fixed top-0 left-0 right-0 h-1 z-[60] pointer-events-none origin-left scale-x-0" style="background: linear-gradient(90deg, #A9D7EE 0%, #5D5FEF 55%, #DFC7F2 100%);"></div>
+
+  <!-- Subtle Ambient Margin Objects -->
+  <div aria-hidden="true" class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+    <div class="ambient-dot-grid absolute top-28 right-4 w-28 h-28 opacity-[0.07]" data-parallax-speed="-0.015"></div>
+    <div class="ambient-dot-grid absolute bottom-32 left-6 w-32 h-24 opacity-[0.07]" data-parallax-speed="0.015"></div>
+    <svg data-parallax-speed="0.03" class="animate-float-slow hidden xl:block absolute top-44 left-8 w-6 h-6 opacity-70" viewBox="0 0 24 24" fill="#D8B78E" stroke="#1A1A1A" stroke-width="1.5">
+      <path d="M12 2L14.5 9.5L22 12L14.5 14.5L12 22L9.5 14.5L2 12L9.5 9.5L12 2Z"></path>
+    </svg>
+    <div data-parallax-speed="-0.025" class="animate-float-reverse hidden xl:block absolute top-72 right-10 w-4 h-4 rounded-full bg-pastel-mint border border-outline opacity-75"></div>
+    <div data-parallax-speed="0.02" class="animate-float-slow hidden xl:block absolute top-[55%] left-10 w-10 h-4 rounded-full border border-outline/40 bg-pastel-blue/40"></div>
+    <svg data-parallax-speed="-0.03" class="animate-float-reverse hidden xl:block absolute bottom-44 right-12 w-5 h-5 opacity-65" viewBox="0 0 24 24" fill="#DFC7F2" stroke="#1A1A1A" stroke-width="1.5">
+      <path d="M12 2L14.5 9.5L22 12L14.5 14.5L12 22L9.5 14.5L2 12L9.5 9.5L12 2Z"></path>
+    </svg>
+  </div>
+
+  <div class="relative z-10 min-h-screen flex flex-col">
+
+    <!-- Persistent Two-Row Light Header -->
+    <header class="sticky top-0 z-50 bg-surface-container-low/80 backdrop-blur-md border-b border-outline">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg lg:px-gutter-xl">
+        <!-- Top Row: Brand Name + Go to page -->
+        <div class="h-16 flex items-center justify-between gap-gutter-lg border-b border-outline-variant">
+          <a href="../home-overview/HomeOverview.html" class="flex items-center gap-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary rounded-full">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAh-n8mNd-FRgjUbo6m0bzp0ZrbYmZ2G9d_gFp6yx4p_Vv02qt-PZ7xSs-TS4BfjIyigrQmCs2d3P-F6FbgS8SgJfzccUZW3myyiAP86BcQSHvYFOB335AE3pQndMNrWhTG2p8ZMu3cAG-167FoxbWZsdu6SoIIqC5UGY9WM3V7QK86uZnaRlq0UyK291o1t9rZewYGVxHXz7PVlVIz5JDCRJlHKA2UP7Lm9eCkjyRE_Rx5uL10Smd51A" alt="Mohamad Najmi" class="w-9 h-9 rounded-full object-cover object-center border border-outline shrink-0" data-stitch-original-src="d1eccb5746ed6a08===../../uploads/najmi-59a949.png">
+            <span data-design-text-token="headline-sm" class="font-display text-headline-sm uppercase tracking-wider text-on-surface">Mohamad Najmi</span>
+          </a>
+
+          <div class="relative">
+            <button type="button" id="go-to-page-btn" aria-expanded="false" aria-controls="go-to-page-menu" class="inline-flex items-center gap-2 min-h-[40px] px-4 py-2 rounded-full bg-surface-container border border-outline-variant font-label text-label-md text-on-surface transition-colors duration-state-change ease-state-change hover:border-outline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+              <span data-design-text-token="label-md">Go to page</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">expand_more</span>
+            </button>
+            <div id="go-to-page-menu" class="absolute right-0 mt-2 w-56 rounded-lg bg-surface-container border border-outline shadow-sm py-2 z-50" hidden>
+              <a href="../home-overview/HomeOverview.html" class="block px-4 py-2.5 font-label text-label-md text-on-surface hover:bg-surface-container-low">Home</a>
+              <a href="../personal-contact/PersonalContact.html" class="block px-4 py-2.5 font-label text-label-md text-on-surface hover:bg-surface-container-low">About &amp; Qualities</a>
+              <a href="../academic-history/AcademicHistory.html" class="block px-4 py-2.5 font-label text-label-md text-on-surface hover:bg-surface-container-low">Education</a>
+              <a href="../personal-skills/PersonalSkills.html" class="block px-4 py-2.5 font-label text-label-md text-on-surface hover:bg-surface-container-low">Skills</a>
+              <a href="ProjectsShowcase.html" class="flex items-center justify-between px-4 py-2.5 font-label text-label-md font-bold text-secondary bg-primary-container/60">
+                <span>Projects</span>
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">check</span>
+              </a>
+              <a href="../resume/Resume.html" class="block px-4 py-2.5 font-label text-label-md text-on-surface hover:bg-surface-container-low">Resume</a>
+              <a href="../project-detail/ProjectDetail.html" class="block px-4 py-2.5 font-label text-label-md text-on-surface hover:bg-surface-container-low">Contact</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Second Row: Centered Navigation Links with Sliding Indicator -->
+        <nav aria-label="Primary Navigation" class="relative flex items-center justify-center gap-1 sm:gap-4 md:gap-6 overflow-x-auto">
+          <span id="nav-sliding-indicator" aria-hidden="true" class="pointer-events-none absolute bottom-0 left-0 h-1 rounded-t-full bg-secondary transition-all duration-300 ease-out"></span>
+          <a href="../home-overview/HomeOverview.html" class="nav-tab relative px-3 py-3.5 font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="../personal-contact/PersonalContact.html" class="nav-tab relative px-3 py-3.5 font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+            <span data-design-text-token="label-lg">About</span>
+          </a>
+          <a href="../academic-history/AcademicHistory.html" class="nav-tab relative px-3 py-3.5 font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+            <span data-design-text-token="label-lg">Education</span>
+          </a>
+          <a href="../personal-skills/PersonalSkills.html" class="nav-tab relative px-3 py-3.5 font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+            <span data-design-text-token="label-lg">Skills</span>
+          </a>
+          <a href="ProjectsShowcase.html" aria-current="page" class="nav-tab relative px-3 py-3.5 font-label text-label-lg font-bold text-on-surface whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+            <span data-design-text-token="label-lg">Projects</span>
+          </a>
+          <a href="../resume/Resume.html" class="nav-tab relative px-3 py-3.5 font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+            <span data-design-text-token="label-lg">Resume</span>
+          </a>
+          <a href="../project-detail/ProjectDetail.html" class="nav-tab relative px-3 py-3.5 font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+            <span data-design-text-token="label-lg">Contact</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="page-enter flex-1 max-w-[1200px] w-full mx-auto px-gutter-lg lg:px-gutter-xl py-section flex flex-col gap-section">
+
+      <!-- Page Header & Filterable Category Tabs -->
+      <section aria-labelledby="showcase-heading" class="flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-4 max-w-3xl">
+          <span class="inline-flex w-fit items-center gap-2 px-3.5 py-1.5 rounded-full bg-pastel-sand text-on-surface border border-outline font-mono text-mono-sm">
+            <span class="material-symbols-outlined text-[16px] text-on-surface" aria-hidden="true">deployed_code</span>
+            <span data-design-text-token="mono-sm">Work Produced &amp; Case Studies</span>
+          </span>
+          <h1 id="showcase-heading" data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg uppercase text-on-surface leading-tight">
+            Projects &amp; <span class="inline-block px-4 py-0.5 rounded-full border-[1.5px] border-outline bg-pastel-sand/50">Systems</span> Built
+          </h1>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty">
+            A curated collection of software engineering builds, self-hosted virtualization infrastructure, network security labs, statistical analyses, and faculty event operations.
+          </p>
+        </div>
+
+        <!-- Filterable Category Tabs with Sliding Active Background -->
+        <div id="filter-tablist" role="tablist" aria-label="Filter projects by category" class="relative flex flex-wrap items-center gap-3 pt-2">
+          <span id="filter-sliding-pill" aria-hidden="true" class="pointer-events-none absolute top-0 left-0 rounded-full bg-primary transition-all duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] z-0"></span>
+          <button type="button" role="tab" aria-selected="true" data-filter="all" class="relative z-10 min-h-[44px] inline-flex items-center px-5 py-2 rounded-full border border-outline font-label text-label-md transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary bg-transparent text-on-primary">
+            <span data-design-text-token="label-md">All</span>
+          </button>
+
+          <button type="button" role="tab" aria-selected="false" data-filter="software" class="relative z-10 min-h-[44px] inline-flex items-center px-5 py-2 rounded-full border border-outline font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-pastel-blue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary bg-surface-container text-on-surface">
+            <span data-design-text-token="label-md">Software Dev</span>
+          </button>
+
+          <button type="button" role="tab" aria-selected="false" data-filter="networking" class="relative z-10 min-h-[44px] inline-flex items-center px-5 py-2 rounded-full border border-outline font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-pastel-lavender focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary bg-surface-container text-on-surface">
+            <span data-design-text-token="label-md">Networking &amp; Infra</span>
+          </button>
+
+          <button type="button" role="tab" aria-selected="false" data-filter="data" class="relative z-10 min-h-[44px] inline-flex items-center px-5 py-2 rounded-full border border-outline font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-pastel-mint focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary bg-surface-container text-on-surface">
+            <span data-design-text-token="label-md">Data Analysis</span>
+          </button>
+
+          <button type="button" role="tab" aria-selected="false" data-filter="leadership" class="relative z-10 min-h-[44px] inline-flex items-center px-5 py-2 rounded-full border border-outline font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-pastel-olive focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary bg-surface-container text-on-surface">
+            <span data-design-text-token="label-md">Leadership/Events</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Detailed Project Grid -->
+      <section aria-label="Projects Grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+
+        <!-- Project 1: Badminton Racket Stringing Management System -->
+        <article data-category="software" class="project-card bento-card group h-full flex flex-col justify-between rounded-xl bg-surface-container border border-outline overflow-hidden">
+          <div class="flex flex-col">
+            <div class="p-4 bg-pastel-blue border-b border-outline">
+              <div class="aspect-video w-full overflow-hidden rounded-lg bg-surface-container border border-outline">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBrTe7ZEOBpgFFeBS7UjZfx4BFgojPpVENo4mfSdNkEiBAlVmCDFa7uU4aTMdZclZPXcHUzehqXg4eHSjn31J52bLQDOYnI52oO2GSC7LOKi79ra4P7W90_jIHKprKbKvWDyRYoftK7dz6IptOJ1CFjYwWAO3Q2VvfUwRYpQaEkk8mku1McBY_nPA6MxF_RQ8q1zlmnvX_PmsCN4Z_8zaNCXWPBXRaBWjmASQLYGTzlyH7Pu5GRfmBCReOAaw" alt="Badminton Racket Stringing Management System desktop interface" class="w-full h-full object-cover transition-transform duration-300 ease-out group-hover:scale-105" data-stitch-original-src="d2634d556a68dac9===../../images/proj_badminton_pos.jpg">
+              </div>
+            </div>
+            <div class="p-6 flex flex-col gap-3">
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg font-bold text-on-surface">
+                Badminton Racket Stringing System
+              </h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                C++ &amp; MySQL desktop management system featuring string inventory tracking, customer tension logs, and automated revenue management reports.
+              </p>
+              <div class="flex flex-wrap items-center gap-2 pt-1">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface bg-pastel-blue border border-outline px-2.5 py-0.5 rounded-full">C++</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface bg-pastel-blue border border-outline px-2.5 py-0.5 rounded-full">MySQL</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface bg-surface-container-low border border-outline px-2.5 py-0.5 rounded-full">Inventory</span>
+              </div>
+            </div>
+          </div>
+          <footer class="px-6 pb-6 pt-4 border-t border-outline-variant flex items-center justify-between gap-3">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant">Software Dev</span>
+            <a href="../project-detail/ProjectDetail.html" class="inline-flex items-center justify-center gap-2 min-h-11 px-4 py-2 rounded-full bg-primary text-on-primary font-label text-label-md transition-transform duration-state-change hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary shrink-0">
+              <span data-design-text-token="label-md">View Case Study</span>
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+            </a>
+          </footer>
+        </article>
+
+        <!-- Project 2: Home Server & Virtualization Lab -->
+        <article data-category="networking" class="project-card bento-card group h-full flex flex-col justify-between rounded-xl bg-surface-container border border-outline overflow-hidden">
+          <div class="flex flex-col">
+            <div class="p-4 bg-pastel-lavender border-b border-outline">
+              <div class="aspect-video w-full overflow-hidden rounded-lg bg-surface-container border border-outline">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrB4HcYzgfWXP9dT15i6XgoI-kpm2QCp-dWipjeCYHAv0xFRGG5R3it_akszZqlNPq5Oh5ww6iwoXI_9UkwrJnMyOAf0516fjqno0YiD_VQIuOVaF4TkpaaqHd66vC5dKpXUkevWYRmsdQrepwjLJD7lD7fwP93FfoiUfqYKHvBpgaPyZaozm1b357hps4SiFaBLrDWS9Xl8dkh2X59Ygi90T6B9fq0BRioULdtPHa0gSNRlK8FM" alt="Home Server and Virtualization Lab dashboard with Proxmox VE and Docker" class="w-full h-full object-cover transition-transform duration-300 ease-out group-hover:scale-105" data-stitch-original-src="2c6f79418928c504===../../images/proj_homelab.jpg">
+              </div>
+            </div>
+            <div class="p-6 flex flex-col gap-3">
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg font-bold text-on-surface">
+                Home Server &amp; Virtualization Lab
+              </h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                Self-hosted hypervisor environment running isolated Linux VMs and containerized services with encrypted remote mesh access via Tailscale.
+              </p>
+              <div class="flex flex-wrap items-center gap-2 pt-1">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface bg-pastel-lavender border border-outline px-2.5 py-0.5 rounded-full">Proxmox VE</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface bg-pastel-lavender border border-outline px-2.5 py-0.5 rounded-full">Docker</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface bg-surface-container-low border border-outline px-2.5 py-0.5 rounded-full">Tailscale</span>
+              </div>
+            </div>
+          </div>
+          <footer class="px-6 pb-6 pt-4 border-t border-outline-variant flex items-center justify-between gap-3">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant">Networking</span>
+            <a href="../project-detail/ProjectDetail.html" class="inline-flex items-center justify-center gap-2 min-h-11 px-4 py-2 rounded-full bg-primary text-on-primary font-label text-label-md transition-transform duration-state-change hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary shrink-0">
+              <span data-design-text-token="label-md">View Case Study</span>
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+            </a>
+          </footer>
+        </article>
+
+        <!-- Project 3: Campus Network Security Lab -->
+        <article data-category="networking" class="project-card bento-card group h-full flex flex-col justify-between rounded-xl bg-surface-container border border-outline overflow-hidden">
+          <div class="flex flex-col">
+            <div class="p-4 bg-pastel-sand border-b border-outline">
+              <div class="aspect-video w-full overflow-hidden rounded-lg bg-surface-container border border-outline">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCpzGpOsgi-_R3cNtclsiwTcqREL-OKW2eeuJ67tXDEizvJdJEbuHMacUyf-ywf3CESlFZ1trkaCQDcHaXa_YzKgYSlxNmnJK3Ww5jX5Z5ldd9ZuG6ZMGyc718MZyuoR1iwgE1nHcq6EXI1fysyw-NI-yvpuwcrxj5943DdkJBZ3v29-RcR34mQcY7OuuJPuJEc3Nn2c4J37LW5QvG2LaWGGEAfkPca8HAHD9uc2cqO9LZWw3-CYZH4UQ" alt="Campus Network Security Lab topology in Cisco Packet Tracer" class="w-full h-full object-cover transition-transform duration-300 ease-out group-hover:scale-105" data-stitch-original-src="613514b2b626ae15===../../images/proj_network_lab.jpg">
+              </div>
+            </div>
+            <div class="p-6 flex flex-col gap-3">
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg font-bold text-on-surface">
+                Campus Network Security Lab
+              </h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                Segmented VLAN topology in Cisco Packet Tracer enforcing Layer 2 switch port security, DHCP snooping, and internal DNS resolution.
+              </p>
+              <div class="flex flex-wrap items-center gap-2 pt-1">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface bg-pastel-sand border border-outline px-2.5 py-0.5 rounded-full">Packet Tracer</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface bg-pastel-sand border border-outline px-2.5 py-0.5 rounded-full">VLANs</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface bg-surface-container-low border border-outline px-2.5 py-0.5 rounded-full">L2 Security</span>
+              </div>
+            </div>
+          </div>
+          <footer class="px-6 pb-6 pt-4 border-t border-outline-variant flex items-center justify-between gap-3">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant">Networking</span>
+            <a href="../project-detail/ProjectDetail.html" class="inline-flex items-center justify-center gap-2 min-h-11 px-4 py-2 rounded-full bg-primary text-on-primary font-label text-label-md transition-transform duration-state-change hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary shrink-0">
+              <span data-design-text-token="label-md">View Case Study</span>
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+            </a>
+          </footer>
+        </article>
+
+        <!-- Project 4: Attendance Data Analysis & Visualization -->
+        <article data-category="data" class="project-card bento-card group h-full flex flex-col justify-between rounded-xl bg-surface-container border border-outline overflow-hidden">
+          <div class="flex flex-col">
+            <div class="p-4 bg-pastel-mint border-b border-outline">
+              <div class="aspect-video w-full overflow-hidden rounded-lg bg-surface-container border border-outline">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrClLEelegGhmc48-Mjq-tnUZMdmtQUAu9jPVw-Fg6k9C8qLNGgtUOkQ2BuruVNHXeUUXserQNsYfoHMld7zYmF5Bc0-yu726wBAsEutMpIBfzOhHWPMBTXLYyqCySw-OMVxPDT6G4xD_-q59yDPxpEBAvZ07HggTLGo2LHJA9iKtFyU771U6kdYXzOSSpOjn7wXRGGZE8S6QhY6LDBIkDOHuzQuGkilR_SYEBkoHKZu-5LNEA" alt="Attendance Data Analysis and Visualization charts built in RStudio with ggplot2" class="w-full h-full object-cover transition-transform duration-300 ease-out group-hover:scale-105" data-stitch-original-src="43a9b4c35ed02b16===../../images/proj_data_r.jpg">
+              </div>
+            </div>
+            <div class="p-6 flex flex-col gap-3">
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg font-bold text-on-surface">
+                Attendance Data Analysis &amp; Report
+              </h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                Exploratory statistical analysis and multi-variable attendance reporting using RStudio with ggplot2 grouped and faceted charts.
+              </p>
+              <div class="flex flex-wrap items-center gap-2 pt-1">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface bg-pastel-mint border border-outline px-2.5 py-0.5 rounded-full">RStudio</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface bg-pastel-mint border border-outline px-2.5 py-0.5 rounded-full">ggplot2</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface bg-surface-container-low border border-outline px-2.5 py-0.5 rounded-full">Faceted Charts</span>
+              </div>
+            </div>
+          </div>
+          <footer class="px-6 pb-6 pt-4 border-t border-outline-variant flex items-center justify-between gap-3">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant">Data Analysis</span>
+            <a href="../project-detail/ProjectDetail.html" class="inline-flex items-center justify-center gap-2 min-h-11 px-4 py-2 rounded-full bg-primary text-on-primary font-label text-label-md transition-transform duration-state-change hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary shrink-0">
+              <span data-design-text-token="label-md">View Case Study</span>
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+            </a>
+          </footer>
+        </article>
+
+        <!-- Project 5: FTMK Event & Management Documentation -->
+        <article data-category="leadership" class="project-card bento-card group h-full flex flex-col justify-between rounded-xl bg-surface-container border border-outline overflow-hidden">
+          <div class="flex flex-col">
+            <div class="p-4 bg-pastel-olive border-b border-outline">
+              <div class="aspect-video w-full overflow-hidden rounded-lg bg-surface-container border border-outline">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrClApbe9mhbV38gPRQhrBk4q5xRwbNCJFff1GEU-4wuN7ZN5j_ZWXQse-vX1XOv2DScV1wpI2idmuiR2prXrvy6ae6HAeF6MzwJqLJL8Zpc1tlGmmOyYZ95cxuCgg8CPafPCuvCfAuIyb22PXjtmSXYOQOYg3sYf5IYoFKgwUqRmSw6GBfSMuoWtdBV1JwPwH9WmZgn1ByLoGvpNWJ4qF8_3-ATys61AnbAKXF7XHWo0va5NiR0sfThoyQ" alt="FTMK student event management and SAF-20 sports coordination" class="w-full h-full object-cover transition-transform duration-300 ease-out group-hover:scale-105" data-stitch-original-src="81f338f148b8829c===../../images/proj_ftmk_events.jpg">
+              </div>
+            </div>
+            <div class="p-6 flex flex-col gap-3">
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg font-bold text-on-surface">
+                FTMK Event &amp; Operations Playbook
+              </h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                Structured event proposals, budget logistics, and tournament schedules for ARTIK Fusion 2026 and SAF-20 inter-faculty sports.
+              </p>
+              <div class="flex flex-wrap items-center gap-2 pt-1">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface bg-pastel-olive border border-outline px-2.5 py-0.5 rounded-full">FICTS</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface bg-pastel-olive border border-outline px-2.5 py-0.5 rounded-full">SAF-20</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface bg-surface-container-low border border-outline px-2.5 py-0.5 rounded-full">ARTIK Fusion</span>
+              </div>
+            </div>
+          </div>
+          <footer class="px-6 pb-6 pt-4 border-t border-outline-variant flex items-center justify-between gap-3">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant">Leadership</span>
+            <a href="../project-detail/ProjectDetail.html" class="inline-flex items-center justify-center gap-2 min-h-11 px-4 py-2 rounded-full bg-primary text-on-primary font-label text-label-md transition-transform duration-state-change hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary shrink-0">
+              <span data-design-text-token="label-md">View Case Study</span>
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+            </a>
+          </footer>
+        </article>
+
+      </section>
+
+    </main>
+
+    <!-- Persistent Clean Footer with Electric Indigo Social Buttons -->
+    <footer class="border-t border-outline bg-surface-container-low">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg lg:px-gutter-xl py-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-1">
+          <span data-design-text-token="headline-sm" class="font-display text-headline-sm uppercase text-on-surface">Mohamad Najmi</span>
+          <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+            Faculty of Information and Communication Technology (FTMK), UTeM · Melaka, Malaysia
+          </span>
+        </div>
+
+        <nav aria-label="Footer Navigation" class="flex flex-wrap items-center gap-6">
+          <a href="../home-overview/HomeOverview.html" class="font-label text-label-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Home</a>
+          <a href="../personal-contact/PersonalContact.html" class="font-label text-label-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">About</a>
+          <a href="../academic-history/AcademicHistory.html" class="font-label text-label-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Education</a>
+          <a href="../personal-skills/PersonalSkills.html" class="font-label text-label-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Skills</a>
+          <a href="ProjectsShowcase.html" class="font-label text-label-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Projects</a>
+        </nav>
+
+        <div class="flex items-center gap-2.5">
+          <a href="https://github.com/yqtrre" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-secondary text-on-secondary transition-transform duration-state-change hover:-translate-y-0.5">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">code</span>
+          </a>
+          <a href="https://www.linkedin.com/in/mohamad-najmi-11b440399/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-secondary text-on-secondary transition-transform duration-state-change hover:-translate-y-0.5">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">work</span>
+          </a>
+          <a href="mailto:mnajmi06@gmail.com" aria-label="Email" class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-secondary text-on-secondary transition-transform duration-state-change hover:-translate-y-0.5">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">mail</span>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const btn = document.getElementById('go-to-page-btn');
+      const menu = document.getElementById('go-to-page-menu');
+      if (btn && menu) {
+        btn.addEventListener('click', function () {
+          const isOpen = !menu.hidden;
+          menu.hidden = isOpen;
+          btn.setAttribute('aria-expanded', String(!isOpen));
+        });
+        document.addEventListener('click', function (e) {
+          if (!btn.contains(e.target) && !menu.contains(e.target)) {
+            menu.hidden = true;
+            btn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+
+      // Sliding active underline in primary navigation
+      const nav = document.querySelector('nav[aria-label="Primary Navigation"]');
+      const indicator = document.getElementById('nav-sliding-indicator');
+      if (nav && indicator) {
+        const navTabs = nav.querySelectorAll('.nav-tab');
+        const activeNav = nav.querySelector('[aria-current="page"]') || navTabs[0];
+        function moveNavIndicator(target, instant) {
+          if (!target) return;
+          if (instant) indicator.style.transition = 'none';
+          const left = target.offsetLeft + 8;
+          const width = Math.max(20, target.offsetWidth - 16);
+          indicator.style.width = width + 'px';
+          indicator.style.transform = 'translateX(' + left + 'px)';
+          if (instant) {
+            void indicator.offsetWidth;
+            indicator.style.transition = '';
+          }
+        }
+        moveNavIndicator(activeNav, true);
+        if (document.fonts && document.fonts.ready) {
+          document.fonts.ready.then(function () { moveNavIndicator(activeNav, true); });
+        }
+        navTabs.forEach(function (tab) {
+          tab.addEventListener('mouseenter', function () { moveNavIndicator(tab); });
+          tab.addEventListener('focusin', function () { moveNavIndicator(tab); });
+          tab.addEventListener('click', function () { moveNavIndicator(tab); });
+        });
+        nav.addEventListener('mouseleave', function () { moveNavIndicator(activeNav); });
+        window.addEventListener('resize', function () { moveNavIndicator(activeNav, true); });
+      }
+
+      // Top scroll-progress bar
+      const progressBar = document.getElementById('scroll-progress-bar');
+      let scrollTicking = false;
+      function updateScrollProgress() {
+        scrollTicking = false;
+        if (!progressBar) return;
+        const scrollTop = window.scrollY || document.documentElement.scrollTop;
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        const ratio = docHeight > 0 ? Math.min(1, Math.max(0, scrollTop / docHeight)) : 0;
+        progressBar.style.transform = 'scaleX(' + ratio + ')';
+      }
+      window.addEventListener('scroll', function () {
+        if (!scrollTicking) {
+          scrollTicking = true;
+          window.requestAnimationFrame(updateScrollProgress);
+        }
+      }, { passive: true });
+      updateScrollProgress();
+
+      // Subtle mouse parallax drift on ambient objects
+      const parallaxEls = document.querySelectorAll('[data-parallax-speed]');
+      if (parallaxEls.length && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        let mouseTicking = false;
+        let lastX = 0;
+        let lastY = 0;
+        window.addEventListener('mousemove', function (e) {
+          lastX = (e.clientX / window.innerWidth) - 0.5;
+          lastY = (e.clientY / window.innerHeight) - 0.5;
+          if (!mouseTicking) {
+            mouseTicking = true;
+            window.requestAnimationFrame(function () {
+              mouseTicking = false;
+              parallaxEls.forEach(function (el) {
+                const speed = parseFloat(el.getAttribute('data-parallax-speed') || '0');
+                const dx = (lastX * speed * 600).toFixed(1);
+                const dy = (lastY * speed * 600).toFixed(1);
+                el.style.transform = 'translate3d(' + dx + 'px, ' + dy + 'px, 0)';
+              });
+            });
+          }
+        }, { passive: true });
+      }
+
+      // Sliding category filter pill + animated grid reflow
+      const tablist = document.getElementById('filter-tablist');
+      const filterPill = document.getElementById('filter-sliding-pill');
+      const tabs = document.querySelectorAll('[role="tab"][data-filter]');
+      const cards = document.querySelectorAll('.project-card');
+      if (!tabs.length || !cards.length) return;
+
+      function positionFilterPill(target, instant) {
+        if (!tablist || !filterPill || !target) return;
+        if (instant) filterPill.style.transition = 'none';
+        filterPill.style.width = target.offsetWidth + 'px';
+        filterPill.style.height = target.offsetHeight + 'px';
+        filterPill.style.transform = 'translate3d(' + target.offsetLeft + 'px, ' + target.offsetTop + 'px, 0)';
+        if (instant) {
+          void filterPill.offsetWidth;
+          filterPill.style.transition = '';
+        }
+      }
+
+      const initialTab = document.querySelector('[role="tab"][aria-selected="true"]') || tabs[0];
+      positionFilterPill(initialTab, true);
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(function () { positionFilterPill(initialTab, true); });
+      }
+      window.addEventListener('resize', function () {
+        const current = document.querySelector('[role="tab"][aria-selected="true"]') || tabs[0];
+        positionFilterPill(current, true);
+      });
+
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          const filter = tab.getAttribute('data-filter');
+          positionFilterPill(tab);
+
+          tabs.forEach(function (t) {
+            const active = t === tab;
+            t.setAttribute('aria-selected', active ? 'true' : 'false');
+            t.classList.toggle('bg-transparent', active);
+            t.classList.toggle('text-on-primary', active);
+            t.classList.toggle('bg-surface-container', !active);
+            t.classList.toggle('text-on-surface', !active);
+          });
+
+          let visibleIdx = 0;
+          cards.forEach(function (card) {
+            const cat = card.getAttribute('data-category');
+            const show = (filter === 'all' || cat === filter);
+            card.classList.remove('filter-reveal');
+            card.style.animationDelay = '';
+            card.hidden = !show;
+            if (show) {
+              void card.offsetWidth;
+              card.style.animationDelay = (visibleIdx * 45) + 'ms';
+              card.classList.add('filter-reveal');
+              visibleIdx += 1;
+            }
+          });
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
